@@ -1,1 +1,1 @@
-Welcome to the physcraper wiki!
+Documentation at https://physcraper.readthedocs.io/en/latest/
